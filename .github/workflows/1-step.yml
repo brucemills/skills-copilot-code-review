@@ -1,9 +1,7 @@
 name: Step 1
 
 on:
-  push:
-    branches:
-      - add-announcement-banner
+  workflow_dispatch:
 
 permissions:
   contents: read
